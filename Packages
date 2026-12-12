@@ -1,0 +1,170 @@
+Package: com.minimalse.calendar
+Name: Mono calendar
+Version: 1.0.12
+Architecture: iphoneos-arm64
+Description: Minimal calendar for Mono. Month grid, year view, search, add. Uses the stock calendars (EventKit).
+Maintainer: you
+Author: you
+Section: Utilities
+Installed-Size: 360
+Filename: debs/com.minimalse.calendar_1.0.12_iphoneos-arm64.deb
+Size: 117474
+MD5sum: be0ec83b7f7d873e23577afd07d06be8
+SHA1: 253395c03558252a47f3650d23a7ea6c1f372814
+SHA256: e9c8ae4e5ed3625f54258511994a49ae3de5eb327ce4257106fc5ab954224d48
+Icon: https://zebedeef.github.io/mono15/CydiaIcon.png
+SileoDepiction: https://zebedeef.github.io/mono15/depictions/com.minimalse.calendar.json
+
+Package: com.minimalse.clock
+Name: Mono clock
+Version: 1.1.2
+Architecture: iphoneos-arm64
+Description: Alarm, stopwatch and timer for Mono. Uses iOS's own alarms and timer (MobileTimer), so they ring the same.
+Maintainer: you
+Author: you
+Section: Utilities
+Installed-Size: 344
+Filename: debs/com.minimalse.clock_1.1.2_iphoneos-arm64.deb
+Size: 116480
+MD5sum: 473fec2bf9c1e1fdd6d5c78ee9eb867a
+SHA1: 01f44285e82c024fcf66124d67edeef5611b3cd1
+SHA256: 8874e14fc75c7e3d263d86cada9acdf0b46d7978828cc4b7fc4ef7fadfdc1e0c
+Icon: https://zebedeef.github.io/mono15/CydiaIcon.png
+SileoDepiction: https://zebedeef.github.io/mono15/depictions/com.minimalse.clock.json
+
+Package: com.minimalse.maps
+Name: Mono maps
+Version: 1.0.13
+Architecture: iphoneos-arm64
+Description: Turn-by-turn driving directions for Mono, no map. Full-screen turn tiles, optional auto-swipe.
+Maintainer: you
+Author: you
+Section: Utilities
+Installed-Size: 380
+Filename: debs/com.minimalse.maps_1.0.13_iphoneos-arm64.deb
+Size: 131950
+MD5sum: 9b8dd103df77a8495169764bc26e3032
+SHA1: 360af1c3b787d283044839bcc435bd982cc7b6ff
+SHA256: 715eecfa4c245636bfb11129e7bf2381c0be66ec8f157af962525765b6bc89e2
+Icon: https://zebedeef.github.io/mono15/CydiaIcon.png
+SileoDepiction: https://zebedeef.github.io/mono15/depictions/com.minimalse.maps.json
+
+Package: com.minimalse.mono
+Name: Mono
+Version: 2.0.29
+Architecture: iphoneos-arm64
+Description: Minimal black-and-white phone for iOS 15 (rootless): text app list, hidden apps, text app switcher, pinned main apps, loading screen, no iOS updates, Mono lock screen, power-button-only wake, Touch Lock, Mono power-off screen, minimal status bar + status word, toolbox, volume bar, volume only with screen on, no pull-downs, always low power, the Settings app in the Mono look (main list, removed settings, search, cover), apps deleted / hidden completely from the hidden list, Mono's apps on the list (talk, clock, notes, podcasts, record, calendar, directory, music), black & white call screen, back-to-call row, dark apps, dark banners, animation speed (every window, every app).
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Installed-Size: 1728
+Filename: debs/com.minimalse.mono_2.0.29_iphoneos-arm64.deb
+Size: 530942
+MD5sum: 337b051aed9834b7e17a3ddd9dfd0191
+SHA1: 48e421a10a41689778b220a5cbc968c11fab199a
+SHA256: f1eb447500f39b378d8287c7789ce51cb843859ed531571ed2ee9042ab9c07bc
+Icon: https://zebedeef.github.io/mono15/CydiaIcon.png
+SileoDepiction: https://zebedeef.github.io/mono15/depictions/com.minimalse.mono.json
+
+Package: com.minimalse.mono-everything
+Name: Mono — everything
+Version: 2.0.29
+Architecture: iphoneos-arm64
+Description: The whole Mono phone in one install (iOS 15, Dopamine): Mono and its eight apps — talk, clock, notes, calendar, podcasts, record, directory, music — plus ElleKit and PreferenceLoader. Restart SpringBoard when Sileo asks.
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, uikittools, com.minimalse.mono (>= 2.0.29), com.minimalse.talk (>= 1.1.8), com.minimalse.clock (>= 1.1.2), com.minimalse.notes (>= 1.2.7), com.minimalse.calendar (>= 1.0.12), com.minimalse.podcasts (>= 1.2.1), com.minimalse.record (>= 1.0.18), com.minimalse.maps (>= 1.0.13), com.minimalse.music (>= 1.0.2)
+Filename: debs/com.minimalse.mono-everything_2.0.29_iphoneos-arm64.deb
+Size: 836
+MD5sum: 1e00e66ffaf27a0ca507d11379b6a088
+SHA1: 09a987f5660a131d90924cc54a2b381c57ac0c32
+SHA256: cbc907fe93a99c835fc82d3b426f02b3d58b4e9d368343cc7fab4023b6ba1aeb
+Icon: https://zebedeef.github.io/mono15/CydiaIcon.png
+SileoDepiction: https://zebedeef.github.io/mono15/depictions/com.minimalse.mono-everything.json
+
+Package: com.minimalse.music
+Name: Mono music
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Description: Mono Music: your albums in two columns, album pages split into sides, the Music app plays. Replaces the stock Music row on Mono's list.
+Maintainer: you
+Author: you
+Section: Utilities
+Installed-Size: 312
+Filename: debs/com.minimalse.music_1.0.2_iphoneos-arm64.deb
+Size: 94394
+MD5sum: 6bee3329060e499098e44e46950bc899
+SHA1: 8e72387cf3bf8e4a2184111081b0a3f6365b2601
+SHA256: 885ea7509ebb6743e82e6fa2b457946a9ba436578b1f4e92ce6b7431d229f4f0
+Icon: https://zebedeef.github.io/mono15/CydiaIcon.png
+SileoDepiction: https://zebedeef.github.io/mono15/depictions/com.minimalse.music.json
+
+Package: com.minimalse.notes
+Name: Mono notes
+Version: 1.2.7
+Architecture: iphoneos-arm64
+Description: Minimal notes for Mono on top of stock Notes (iCloud). Reads live; two-way editing through Apple's Notes code behind a switch.
+Maintainer: you
+Author: you
+Section: Utilities
+Installed-Size: 536
+Filename: debs/com.minimalse.notes_1.2.7_iphoneos-arm64.deb
+Size: 193410
+MD5sum: e02fba8fd7cd48bf6806280cc458e5df
+SHA1: e115d909a3862862a6e5fa3309e3f552c49d29b0
+SHA256: 508bc35b491f84279ff28702585d723fbe81026bf99c2c743660f9a1dbf4126a
+Icon: https://zebedeef.github.io/mono15/CydiaIcon.png
+SileoDepiction: https://zebedeef.github.io/mono15/depictions/com.minimalse.notes.json
+
+Package: com.minimalse.podcasts
+Name: Mono podcasts
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Description: Minimal podcast player for Mono. iOS 15 (rootless). Imports the stock Podcasts library once (read-only).
+Maintainer: you
+Author: you
+Section: Utilities
+Installed-Size: 416
+Filename: debs/com.minimalse.podcasts_1.2.1_iphoneos-arm64.deb
+Size: 149896
+MD5sum: 48f1dca5e66319b2724f84bc0a71e61c
+SHA1: 2d9d433e15dd13821b86c3d046aa3eb218ec2260
+SHA256: 8ad2e8d7ed22841dd16f178f208a071f85e732481741daed97642b1139ce7dc9
+Icon: https://zebedeef.github.io/mono15/CydiaIcon.png
+SileoDepiction: https://zebedeef.github.io/mono15/depictions/com.minimalse.podcasts.json
+
+Package: com.minimalse.record
+Name: Mono record
+Version: 1.0.18
+Architecture: iphoneos-arm64
+Description: Bare-bones voice recorder for Mono. Shares the Voice Memos recordings.
+Maintainer: you
+Author: you
+Section: Utilities
+Installed-Size: 312
+Filename: debs/com.minimalse.record_1.0.18_iphoneos-arm64.deb
+Size: 100378
+MD5sum: d39d406b5264b66f7608b112f71756eb
+SHA1: 304d2a683c3af692196d97a533a096d1eb9a16a4
+SHA256: 3f81534283bda34705f7ef89608048b373b1e90c92fbf7e231573f6ad25e5279
+Icon: https://zebedeef.github.io/mono15/CydiaIcon.png
+SileoDepiction: https://zebedeef.github.io/mono15/depictions/com.minimalse.record.json
+
+Package: com.minimalse.talk
+Name: Mono talk
+Version: 1.1.8
+Architecture: iphoneos-arm64
+Description: Calls and texts in one list for Mono (iOS 15). Reads Messages, call history and contacts read-only; sends through Messages' own engine when iOS allows it, else through the stock compose sheet.
+Maintainer: you
+Author: you
+Section: Utilities
+Installed-Size: 620
+Filename: debs/com.minimalse.talk_1.1.8_iphoneos-arm64.deb
+Size: 223686
+MD5sum: 7bab893044aeb0182c33eb1412f2a1bd
+SHA1: 8805c1f93b8bd15a951304e72822cf855bfd3552
+SHA256: ada3bbeca865b35ce25ad3ff146542c09250156b6e0b1ea61f30c735d07aac02
+Icon: https://zebedeef.github.io/mono15/CydiaIcon.png
+SileoDepiction: https://zebedeef.github.io/mono15/depictions/com.minimalse.talk.json

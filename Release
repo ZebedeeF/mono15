@@ -1,0 +1,27 @@
+Origin: Mono
+Label: Mono
+Suite: stable
+Version: 2.0.29
+Codename: mono15
+Architectures: iphoneos-arm64
+Components: main
+Description: Mono for iOS 15 (Dopamine, rootless) — a supremely minimal iPhone SE. Install "Mono — everything".
+Date: Sat, 12 Dec 2026 06:36:34 GMT
+MD5Sum:
+ e8e2c24dba44795c1ad2f1fcc60c194a 7784 Packages
+ 2dbffe60f82b5cef2c1a6e73d5673ef8 2694 Packages.bz2
+ ab487f423f9c670b0381b55ac6d7a130 2667 Packages.gz
+ 5c3ba9594e667617029699ca04bf6366 2604 Packages.xz
+ 7fae1e7915528fc92979b2ce10fb04f9 2589 Packages.zst
+SHA1:
+ d885e099620237bb301d25ddb07f54ea96a2e970 7784 Packages
+ e72b084ee7f03aecc2eb3c7b0fddd2affd89b836 2694 Packages.bz2
+ 2dad987f519a4e26bce6e354d6502b3a2a9e802c 2667 Packages.gz
+ 2251cbeafdee12ef718d96fbdfcd74eb6f81ec96 2604 Packages.xz
+ 63a932b33ca53df1e872399324b0728adcec5021 2589 Packages.zst
+SHA256:
+ f2245ff003eda55c59c734b8c026d3000025256c696f7e8201a76b6624d0614f 7784 Packages
+ 7f9974a89dd1e31b148cecd239df7adec95f5f5d56e40171c33cd84dd38446c6 2694 Packages.bz2
+ 62d29df80162b33468e39e3ae8bd9b509fd0cbb47fba708c4183cb21171c3e12 2667 Packages.gz
+ 2411ee0d205cdd212515e212b4c0c5147564026575b85c3ffb16a66e4fa46fa6 2604 Packages.xz
+ 2e9ac9c3ced3ff43eec967ce7209382078b0a5df2a6303316f97d08c1a3c82fd 2589 Packages.zst

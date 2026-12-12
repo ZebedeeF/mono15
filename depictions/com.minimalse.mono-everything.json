@@ -1,0 +1,37 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tintColor": "#8e8e93",
+ "tabs": [
+  {
+   "tabname": "details",
+   "class": "DepictionStackView",
+   "tintColor": "#8e8e93",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "the whole mono phone in one install (ios 15, dopamine): mono and its eight apps — talk, clock, notes, calendar, podcasts, record, directory, music — plus ellekit and preferenceloader. restart springboard when sileo asks.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "version",
+     "text": "2.0.29"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "for",
+     "text": "iphone se · ios 15 · dopamine"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "installs mono, its eight apps, ellekit and preferenceloader. restart springboard when sileo asks.",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}
