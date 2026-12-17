@@ -1,0 +1,32 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tintColor": "#8e8e93",
+ "tabs": [
+  {
+   "tabname": "details",
+   "class": "DepictionStackView",
+   "tintColor": "#8e8e93",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "minimal podcast player for mono. ios 15 (rootless). imports the stock podcasts library once (read-only).",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "version",
+     "text": "1.2.5"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "for",
+     "text": "iphone se · ios 15 · dopamine"
+    }
+   ]
+  }
+ ]
+}

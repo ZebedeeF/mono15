@@ -1,24 +1,27 @@
 Origin: Mono
 Label: Mono
 Suite: stable
-Version: 2.0.45
+Version: 2.0.54
 Codename: mono15
 Architectures: iphoneos-arm64
 Components: main
 Description: Mono for iOS 15 (Dopamine, rootless) — a supremely minimal iPhone SE. Install "Mono — everything".
-Date: Thu, 17 Dec 2026 01:50:49 GMT
+Date: Thu, 17 Dec 2026 09:31:44 GMT
 MD5Sum:
- c9463bd915354df43b2f1d67bb5ac0ab 7791 Packages
- 6b82541fd0117135115b167b2915bc8a 2693 Packages.bz2
- 863ff9f594f6d413374e013cb598c498 2676 Packages.gz
- 6e6766118baa20488208a508c264ad5c 2604 Packages.xz
+ f92d8c34bf1b5236e4b48e573c4d17bd 7791 Packages
+ b4ea9379904fe359ffe93357192dec54 2700 Packages.bz2
+ eb5f044cd35dc5f100be3fbc62070879 2657 Packages.gz
+ 4c1731980130c90903fb95143800ca28 2612 Packages.xz
+ 8906e1fed0632bf39921a9c257e24cc8 2579 Packages.zst
 SHA1:
- c7acf0ad9556989cee19d5516ad1b71e0fb902c8 7791 Packages
- 3aa5233da36d2ec73a09335806dd7d0ac2726419 2693 Packages.bz2
- ae78f9df61d18cb67f8d55ee2ca8c853a9e79021 2676 Packages.gz
- f5ab531be3b89957aef6a6c1d742944210feb6e8 2604 Packages.xz
+ a5874a39861bf32cd2e7b08733bed700d863b6d3 7791 Packages
+ 780274f6c1024895d91c9acdb026bcf97cf9455e 2700 Packages.bz2
+ 190117126f72d1c5c8fc6f1cd2fa6d2ac224362f 2657 Packages.gz
+ a629f46d17092d1844aa805938af7c2b8e1cba80 2612 Packages.xz
+ 296f0135bf7a3aed41e0fb20f1f9eed67edbe918 2579 Packages.zst
 SHA256:
- 6da149bb0f0922020dd8387b38b28f01cc847f2e8d86e994b422c420d1ec5e0e 7791 Packages
- 0858b1ad4bb4960685408b6eb2b8dc65421c68974c017418fe3c59a02eb6e8c5 2693 Packages.bz2
- 86d5ec29a8d80aac32f0cb21d9033dc8da5010b603204173120213e172bd1e49 2676 Packages.gz
- 4f247fc73509f20eb3d4bb9630e49feaf6648b1556102b8faeb5b3e78509c2d2 2604 Packages.xz
+ 25354b14d0ba2b7956e6f2aadbeba46b64d99b25c53f33470b28252777394bdd 7791 Packages
+ e23aabfdb8ab4eedca29dc716877127291d2f1a4299912dda3416a1458f5c0aa 2700 Packages.bz2
+ a53fc395397ed161577cfb7eda161ba8a6d3988a9f87c2ca02b6f7d2c3c31c61 2657 Packages.gz
+ e70d678f36c9a8caa8411b0aed594c7ef7b3bbdc04896236ad2dbc6226629fe9 2612 Packages.xz
+ 17e4aa0ab967bd9d5d2020b24d9056829f41a32322f23b0978eaecf7767c5063 2579 Packages.zst

@@ -1,0 +1,32 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tintColor": "#8e8e93",
+ "tabs": [
+  {
+   "tabname": "details",
+   "class": "DepictionStackView",
+   "tintColor": "#8e8e93",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "calls and texts in one list for mono (ios 15). reads messages, call history and contacts read-only; sends through messages' own engine when ios allows it, else through the stock compose sheet.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "version",
+     "text": "1.1.19"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "for",
+     "text": "iphone se · ios 15 · dopamine"
+    }
+   ]
+  }
+ ]
+}
