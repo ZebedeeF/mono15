@@ -1,0 +1,32 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tintColor": "#8e8e93",
+ "tabs": [
+  {
+   "tabname": "details",
+   "class": "DepictionStackView",
+   "tintColor": "#8e8e93",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "minimal black-and-white phone for ios 15 (rootless): text app list, hidden apps, text app switcher, pinned main apps, loading screen, no ios updates, mono lock screen, power-button-only wake, touch lock, mono power-off screen, minimal status bar + status word, toolbox, volume bar, volume only with screen on, no pull-downs, always low power, the settings app in the mono look (main list, removed settings, search, cover), apps deleted / hidden completely from the hidden list, mono's apps on the list (talk, clock, notes, podcasts, record, calendar, directory, music), black & white call screen, back-to-call row, dark apps, dark banners, animation speed (every window, every app).",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "version",
+     "text": "2.0.45"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "for",
+     "text": "iphone se · ios 15 · dopamine"
+    }
+   ]
+  }
+ ]
+}

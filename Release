@@ -1,27 +1,24 @@
 Origin: Mono
 Label: Mono
 Suite: stable
-Version: 2.0.29
+Version: 2.0.45
 Codename: mono15
 Architectures: iphoneos-arm64
 Components: main
 Description: Mono for iOS 15 (Dopamine, rootless) — a supremely minimal iPhone SE. Install "Mono — everything".
-Date: Sat, 12 Dec 2026 06:36:34 GMT
+Date: Thu, 17 Dec 2026 01:50:49 GMT
 MD5Sum:
- e8e2c24dba44795c1ad2f1fcc60c194a 7784 Packages
- 2dbffe60f82b5cef2c1a6e73d5673ef8 2694 Packages.bz2
- ab487f423f9c670b0381b55ac6d7a130 2667 Packages.gz
- 5c3ba9594e667617029699ca04bf6366 2604 Packages.xz
- 7fae1e7915528fc92979b2ce10fb04f9 2589 Packages.zst
+ c9463bd915354df43b2f1d67bb5ac0ab 7791 Packages
+ 6b82541fd0117135115b167b2915bc8a 2693 Packages.bz2
+ 863ff9f594f6d413374e013cb598c498 2676 Packages.gz
+ 6e6766118baa20488208a508c264ad5c 2604 Packages.xz
 SHA1:
- d885e099620237bb301d25ddb07f54ea96a2e970 7784 Packages
- e72b084ee7f03aecc2eb3c7b0fddd2affd89b836 2694 Packages.bz2
- 2dad987f519a4e26bce6e354d6502b3a2a9e802c 2667 Packages.gz
- 2251cbeafdee12ef718d96fbdfcd74eb6f81ec96 2604 Packages.xz
- 63a932b33ca53df1e872399324b0728adcec5021 2589 Packages.zst
+ c7acf0ad9556989cee19d5516ad1b71e0fb902c8 7791 Packages
+ 3aa5233da36d2ec73a09335806dd7d0ac2726419 2693 Packages.bz2
+ ae78f9df61d18cb67f8d55ee2ca8c853a9e79021 2676 Packages.gz
+ f5ab531be3b89957aef6a6c1d742944210feb6e8 2604 Packages.xz
 SHA256:
- f2245ff003eda55c59c734b8c026d3000025256c696f7e8201a76b6624d0614f 7784 Packages
- 7f9974a89dd1e31b148cecd239df7adec95f5f5d56e40171c33cd84dd38446c6 2694 Packages.bz2
- 62d29df80162b33468e39e3ae8bd9b509fd0cbb47fba708c4183cb21171c3e12 2667 Packages.gz
- 2411ee0d205cdd212515e212b4c0c5147564026575b85c3ffb16a66e4fa46fa6 2604 Packages.xz
- 2e9ac9c3ced3ff43eec967ce7209382078b0a5df2a6303316f97d08c1a3c82fd 2589 Packages.zst
+ 6da149bb0f0922020dd8387b38b28f01cc847f2e8d86e994b422c420d1ec5e0e 7791 Packages
+ 0858b1ad4bb4960685408b6eb2b8dc65421c68974c017418fe3c59a02eb6e8c5 2693 Packages.bz2
+ 86d5ec29a8d80aac32f0cb21d9033dc8da5010b603204173120213e172bd1e49 2676 Packages.gz
+ 4f247fc73509f20eb3d4bb9630e49feaf6648b1556102b8faeb5b3e78509c2d2 2604 Packages.xz

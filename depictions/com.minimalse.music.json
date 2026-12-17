@@ -1,0 +1,32 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tintColor": "#8e8e93",
+ "tabs": [
+  {
+   "tabname": "details",
+   "class": "DepictionStackView",
+   "tintColor": "#8e8e93",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "mono music: your albums in two columns, album pages split into sides, the music app plays. replaces the stock music row on mono's list.",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "version",
+     "text": "1.1.4"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "for",
+     "text": "iphone se · ios 15 · dopamine"
+    }
+   ]
+  }
+ ]
+}
